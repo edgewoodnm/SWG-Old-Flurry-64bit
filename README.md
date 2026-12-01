@@ -4,6 +4,8 @@ A separate Windows x64 launcher and experimental x64 DirectX 12 client.
 
 ## Download
 
+**For the new Live host, close the old launcher and run [Old Flurry Live Launcher 3.1.5](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit/releases/tag/launcher-v3.1.5).** Then open the launcher, click **Update** if offered, and click **Play**. The Update button refreshes the game files and runtime. It does not replace the launcher executable.
+
 Download **Old-Flurry-64-Bit-v3.0.0-Beta.zip** from [Releases](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit/releases). Extract the ZIP completely and run `OldFlurryLauncher.exe`. Setup creates permanent Desktop and Start Menu shortcuts. Click **DOWNLOAD & INSTALL**, wait for verification, then **PLAY**.
 
 The ZIP includes the x64 client executable, matching runtime DLLs, the self-contained x64 launcher and approved Old Flurry artwork. The launcher downloads the existing sanitized base-game archives and latest public content separately. Internet and approximately 20 GB free disk space are required. No separate .NET installation is needed.
