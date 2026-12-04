@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "version": "1.0.0",
@@ -44,10 +44,10 @@
       "sha256": "32e80c3d4436a70c93407f461c4fe36eb9aa38e9c329bf8f35117560ea7e374a"
     },
     {
-      "version": "1.0.0",
-      "packageUrl": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher/releases/download/base-v1.0.0/Old-Flurry-Base-1.0.0-part08.zip",
-      "size": 315949470,
-      "sha256": "0f84be39be2b0275b271381d3e5854196772e921d7380599ec51b79a16a4c2d7"
+      "version": "1.0.1",
+      "packageUrl": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher/releases/download/base-v1.0.1/Old-Flurry-Base-1.0.1-part08.zip",
+      "size": 315947201,
+      "sha256": "ee9b266c07fa9806c1c2a1cf3a9284a5c73923d2bbdddcc37e09e01e0cd40c30"
     }
   ]
 }
